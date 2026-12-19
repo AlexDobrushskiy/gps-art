@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gps-art"
+version = "0.1.0"
+description = "GPS-art running routes: draw a number with your track through real streets"
+requires-python = ">=3.10"
+license = "MIT"
+readme = "README.md"
+dependencies = ["click", "networkx", "numpy", "scipy"]
+
+[project.urls]
+Homepage = "https://github.com/AlexDobrushskiy/gps-art"
+
+[project.scripts]
+gps-art = "gps_art.cli:main"
+
+[tool.setuptools]
+packages = ["gps_art"]

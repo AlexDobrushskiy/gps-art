@@ -1,0 +1,23 @@
+{
+  "name": "gps-art",
+  "description": "Marketplace for the gps-art skill: GPS-art running routes that draw a number through real streets.",
+  "owner": {
+    "name": "Alex Dobrushskiy",
+    "url": "https://github.com/AlexDobrushskiy"
+  },
+  "plugins": [
+    {
+      "name": "gps-art",
+      "description": "Generate a GPS-art running route that draws a number (birthday age, race number, year) through real OpenStreetMap streets, start and finish at home. GPX variants plus a preview page.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Alex Dobrushskiy",
+        "url": "https://github.com/AlexDobrushskiy"
+      },
+      "homepage": "https://github.com/AlexDobrushskiy/gps-art",
+      "category": "productivity",
+      "tags": ["gps-art", "strava-art", "running", "gpx", "openstreetmap"],
+      "source": "./"
+    }
+  ]
+}

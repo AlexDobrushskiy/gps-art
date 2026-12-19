@@ -1,0 +1,10 @@
+{
+  "name": "gps-art",
+  "description": "GPS-art running routes: draw a number with your track through real streets, start and finish at home. GPX variants plus a preview page.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Alex Dobrushskiy",
+    "url": "https://github.com/AlexDobrushskiy"
+  },
+  "homepage": "https://github.com/AlexDobrushskiy/gps-art"
+}
